@@ -1,0 +1,5 @@
+
+{
+  "name": "Financial 10-K Q&A Agent",
+  "description": "An AI-powered RAG system that answers financial questions about Google, Microsoft, and NVIDIA using their 2022-2024 10-K filings. It demonstrates query decomposition and multi-step reasoning for complex questions."
+}
